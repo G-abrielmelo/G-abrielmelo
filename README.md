@@ -23,14 +23,21 @@ Estou construindo minha base em engenharia de software com projetos próprios: A
 **Frontend:** HTML5 · CSS3 · JavaScript · Chart.js  
 **Ferramentas e práticas:** Git · GitHub · testes automatizados (unittest) · Figma
 
-## 📌 Projeto em destaque
+## 📌 Projetos em destaque
 
 ### [Sistema de Organização Financeira Pessoal](https://github.com/G-abrielmelo/organizacao-financeira)
-Aplicação web full-stack para controle de receitas e despesas, com API REST em Flask, persistência em SQLite, dashboard com gráfico por categoria e testes automatizados da API com unittest e Flask test client.
+Aplicação web full-stack para controle de receitas e despesas, publicada e com **demo ao vivo**: API REST em Flask, SQLite, login com senha em hash, conta demo pública isolada da conta pessoal, dashboard com gráfico por categoria, 9 testes automatizados e deploy contínuo no Railway a cada push no GitHub.
+
+▶️ [Testar a demo](https://organizacao-financeira-production-a213b18f.up.railway.app) (o primeiro acesso pode demorar alguns segundos)
+
+### [Bolso Verde](https://github.com/G-abrielmelo/dio-lab-vibe-coding-app-financas)
+Conceito do mesmo produto pensado com IA: PRD refinado antes da primeira mensagem e app mobile-first criado no Lovable, com agente conversacional que transforma uma meta de economia em plano calculado. Projeto entregue no desafio de Vibe Coding da DIO.
+
+▶️ [Ver o protótipo](https://wallet-green.lovable.app)
 
 ## 🌱 Atualmente
 
-- Evoluindo o projeto financeiro: autenticação, deploy e novas funcionalidades
+- Evoluindo o projeto financeiro por etapas: modo escuro, edição de transações e resumo por mês
 - Estudando Python e IA aplicada ao desenvolvimento
 - Inglês avançado em leitura e escrita, com conversação em desenvolvimento
 
