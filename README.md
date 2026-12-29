@@ -1,3 +1,5 @@
+🇧🇷 **Português** · 🇺🇸 [English](README.en.md)
+
 # Olá, eu sou o Gabriel 👋
 
 Desenvolvedor de software júnior full-stack, com foco em **Python e aplicações web**. Formado em Análise e Desenvolvimento de Sistemas e cursando pós-graduação em IA Aplicada a Growth Marketing. Moro em Recife, PE.
